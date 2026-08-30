@@ -40,9 +40,12 @@ export class AutoReplacerPlugin {
 				editor
 			);
 
-			editor.transaction({
-				changes,
-			});
+			if (changes.length > 0) {
+    		    editor.transaction({
+    		        changes,
+    		    });
+    		}
+
 		}
 	};
 
